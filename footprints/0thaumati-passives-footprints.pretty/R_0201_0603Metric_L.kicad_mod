@@ -1,0 +1,127 @@
+(footprint "R_0201_0603Metric_L"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Resistor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 least, generated with IPC-7351B formulas (F=0.1 P=0.05)")
+	(tags "resistor")
+	(property "Reference" "REF**"
+		(at 0 -0.95 0)
+		(layer "F.SilkS")
+		(uuid "b561872e-a46e-4e9d-84b6-d2bfcbe361d2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "R_0201_0603Metric_L"
+		(at 0 0.95 0)
+		(layer "F.Fab")
+		(uuid "9c31aa2c-e291-46e3-b749-02643c5d3695")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f80c517a-c096-48a3-9b61-8d8934592e3a")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "26ad0e3f-bdba-4628-a999-97a0020b7b58")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -0.55 -0.25)
+		(end 0.55 0.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "a3634675-d0fe-4785-a41e-cd92fe0a2c36")
+	)
+	(fp_rect
+		(start -0.3 -0.15)
+		(end 0.3 0.15)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "95bffd77-d4c3-4ff5-9397-8b9edf0432a4")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "21344091-5dab-41a8-b630-c782c0386cc0")
+		(effects
+			(font
+				(size 0.25 0.25)
+				(thickness 0.04)
+			)
+		)
+	)
+	(pad "" smd roundrect
+		(at -0.295 0)
+		(size 0.238 0.27)
+		(layers "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "f05b9372-413e-49d7-8fc8-aef50a7f753c")
+	)
+	(pad "" smd roundrect
+		(at 0.295 0)
+		(size 0.238 0.27)
+		(layers "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "59177a71-94f0-4699-aa19-aa166bd2cac9")
+	)
+	(pad "1" smd roundrect
+		(at -0.27 0)
+		(size 0.36 0.3)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "16db9b43-1d1c-4f7f-aa19-6226e2b21660")
+	)
+	(pad "2" smd roundrect
+		(at 0.27 0)
+		(size 0.36 0.3)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "f09bc68b-9967-4a60-8353-bae957ec3f03")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0201_0603Metric.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
